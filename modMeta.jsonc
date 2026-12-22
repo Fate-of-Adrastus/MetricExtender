@@ -1,14 +1,14 @@
 {
-  "mod_id": "template_modid",
+  "mod_id": "metricextender",
   "version": "0.0.1",
   "mod_page_url": "",
-  "dll": "TemplateMod.dll",
+  "dll": "MetricExtender.dll",
   "authors": [],
-  "icon": "textures/template_modid/icon",
+  "icon": "",
   "mappings": "",
   "dependencies": {
-    "quintessential_core": "[0.7.0,)",
-    "quintessential_data": "[0.7.0,)"
+    "quintessential_core": "[0.10.3,)",
+    "quintessential_data": "[0.10.3,)"
   },
   "conflicts": []
 }

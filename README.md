@@ -1,4 +1,2 @@
-﻿# Template mod
-The template mod for CE Opus Magnum modding.
-
-Still work in progress.
+﻿# Metric Extender
+Metric Extender is an API for storing additional metric data for a solution.
