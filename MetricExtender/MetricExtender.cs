@@ -8,7 +8,9 @@ internal class MetricExtender : QuintessentialMod, IDataMod {
 
     public override void Load() { }
 
-    public override void LoadContent() { }
+    public override void LoadContent() {
+        SolutionScoresComponent.Register();
+    }
     public override void LoadCompatContent() { }
     public override void FinaliseContent() { }
 
