@@ -7,10 +7,10 @@ using System.Collections.Generic;
 using System.Linq;
 
 internal class patch_CompletionScreen {
-    static Texture metricextenderGoLeft = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_left");
-    static Texture metricextenderGoLeftHover = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_left_hover");
-    static Texture metricextenderGoRight = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_right");
-    static Texture metricextenderGoRightHover = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_right_hover");
+    public static Texture metricextenderGoLeft = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_left");
+    public static Texture metricextenderGoLeftHover = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_left_hover");
+    public static Texture metricextenderGoRight = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_right");
+    public static Texture metricextenderGoRightHover = AssetLoaderHelper.LoadTexture("textures/metricextender/window/arrow_right_hover");
 
     private static int metricextenderShownMetricOffset;
     public static Dictionary<CustomMetric, ScoreDataForDisplay> metricextenderCustomData;
