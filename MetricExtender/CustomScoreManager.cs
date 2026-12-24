@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.IO;
 using System.Linq;
 
 namespace MetricExtender;
@@ -65,11 +64,10 @@ internal static class CustomScoreManager {
                 metricScores[(int)scoreMetric] = -1;
                 num = -1;
             }
-            scoresComponent.CustomScores[GetCustomLeaderboardKey(solution.GetPuzzle(), metricGroupId, scoreMetric)] = num;
+            string key = GetCustomLeaderboardKey(solution.GetPuzzle(), metricGroupId, scoreMetric);
+            scoresComponent.CustomScores[key] = num;
+            MetricExtender.CustomScoresData.SetPuzzleScore(solution, key, num);
         }
-        ((patch_RobustFileWriter)(object)PlatformBridge.fileWriter).metricextenderClearTimer();
-        PlatformBridge.fileWriter.AttemptWrites();
-        solution.Save();
 
         foreach (ScoreMetric scoreMetric in ScoreManager.metrics) {
             string leaderboardKey = GetCustomLeaderboardKey(solution.GetPuzzle(), metricGroupId, scoreMetric);
